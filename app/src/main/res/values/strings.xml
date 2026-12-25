@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xem Trên Xe</string>
+    <string name="back_to_list">Về danh sách</string>
+    <string name="bad_link">Đây không phải link video YouTube</string>
+    <string name="favorite">Thêm vào yêu thích</string>
+    <string name="hint_start">Tìm một video, hoặc bấm Chia sẻ trong app YouTube rồi chọn Xem Trên Xe.</string>
+    <string name="listening">Đang nghe…</string>
+    <string name="mic_on_phone">Mở app trên điện thoại một lần để cấp quyền micro.</string>
+    <string name="no_favorites">Bấm ngôi sao ở một video để lưu vào đây.</string>
+    <string name="no_history">Video đã phát sẽ hiện ở đây.</string>
+    <string name="no_results">Không tìm thấy video nào.</string>
+    <string name="no_speech">Máy này chưa có dịch vụ nhận giọng nói.</string>
+    <string name="opening">Đang mở video…</string>
+    <string name="pause">Tạm dừng</string>
+    <string name="play">Phát</string>
+    <string name="play_error">Không phát được: %1$s</string>
+    <string name="search_error">Không tìm được: %1$s</string>
+    <string name="search_hint">Tìm video</string>
+    <string name="speech_error">Chưa nghe rõ, bạn thử lại nhé.</string>
+    <string name="tab_favorites">Yêu thích</string>
+    <string name="tab_history">Đã xem</string>
+    <string name="tab_search">Kết quả</string>
+    <string name="unfavorite">Bỏ khỏi yêu thích</string>
+    <string name="voice_search">Tìm bằng giọng nói</string>
+
+    <!-- Tính năng nâng cấp v1.1.0 -->
+    <string name="quality_title">Chọn chất lượng video</string>
+    <string name="quality_current">Đang phát: %1$dp</string>
+    <string name="quality_applied">Đã chọn chất lượng: %1$s</string>
+    <string name="auto_next_on">Tự chuyển bài: BẬT</string>
+    <string name="auto_next_off">Tự chuyển bài: TẮT</string>
+    <string name="auto_next_short_on">Tự tiếp</string>
+    <string name="auto_next_short_off">Dừng cuối</string>
+    <string name="seek_back_10">Tua lùi 10 giây</string>
+    <string name="seek_fwd_10">Tua nhanh 10 giây</string>
+    <string name="prev_video">Video trước</string>
+    <string name="next_video">Video tiếp theo</string>
+    <string name="toggle_hud">Ẩn/hiện đồng hồ &amp; thời tiết</string>
+    <string name="weather_loading">Đang tải thời tiết…</string>
+    <string name="weather_dialog_title">Thời tiết &amp; Vị trí</string>
+    <string name="weather_gps_auto">Tự động theo GPS của xe</string>
+    <string name="weather_refresh_now">Cập nhật thời tiết ngay</string>
+    <string name="weather_source_gps">GPS</string>
+    <string name="widget_description">Đồng hồ, thời tiết và điều khiển phát video Xem Trên Xe</string>
+    <string name="widget_idle">Chạm để mở Xem Trên Xe</string>
+</resources>
